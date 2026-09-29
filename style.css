@@ -6,8 +6,7 @@
  * Hairline borders at low-alpha white (rgba 0.06–0.12) do the separation
  * work; depth is intentionally restrained in favor of tonal contrast.
  *
- * Type: Inter Tight (display, closest free match to SF Pro Display),
- *      Inter (body), JetBrains Mono (mono, closest free match to SF Mono).
+ * Type: Inter Tight (display), Inter (body), JetBrains Mono (mono).
  * ─────────────────────────────────────────────────────────────────────── */
 
 :root {
@@ -57,14 +56,14 @@
     --danger:  #ff453a;
 
     /* ─── Typography ──────────────────────────────────────────────────
-     * SF Pro Display / SF Pro Text / SF Mono are not on Google Fonts.
-     * Per DESIGN.md §3: "Inter for text-heavy implementation and
-     * SF Pro Display-like metrics approximated with Inter Tight for
-     * headings." We bind Inter Tight to the display role and Inter
-     * to the text role so the two-family split survives the swap. */
-    --font-display: "SF Pro Display", "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --font-body:    "SF Pro Text", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --font-mono:    "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Monaco, Consolas, monospace;
+     * Inter, Inter Tight and JetBrains Mono are pulled from Google Fonts
+     * by the <link> in index.html, so nothing needs to be installed
+     * locally — the fallbacks below only engage if that request fails.
+     * Inter Tight stays bound to the display role, Inter to the text
+     * role, preserving the two-family split. */
+    --font-display: "Inter Tight", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-body:    "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-mono:    "JetBrains Mono", ui-monospace, Menlo, Monaco, Consolas, monospace;
 
     /* Type scale (px) — verbatim from the Apple tokens contract */
     --text-xs:   12px;   /* Micro UI */

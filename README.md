@@ -27,7 +27,7 @@ A standalone web interface for searching and copying aircraft ICAO type codes. H
 
 - **HTML5 & CSS3** — Custom grid-based layout and modern typography.
 - **Vanilla JavaScript** — High-performance filtering and clipboard management.
-- **Fonts** — [SF Pro family](https://developer.apple.com/fonts) and [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono).
+- **Fonts** — [Inter](https://fonts.google.com/specimen/Inter) (with [Inter Tight](https://fonts.google.com/specimen/Inter+Tight) for headings) and [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono), self-hosted via Google Fonts.
 
 ## Data Sources
 
